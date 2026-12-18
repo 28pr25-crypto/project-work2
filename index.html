@@ -20,7 +20,7 @@
       min-height: 100vh;
     }
 
-    /* Верхній блок із написом Портфоліо */
+    /* Верхній блок із написом Портфоліо та кнопкою */
     .header-banner {
       background-color: #f9b5c8;
       border-bottom: 2px solid #e08ea4;
@@ -33,6 +33,25 @@
       color: #5a4a4e;
       text-transform: uppercase;
       letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    /* Стиль кнопки переходу */
+    .nav-btn {
+      display: inline-block;
+      background-color: #ffffff;
+      color: #5a4a4e;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+      padding: 8px 18px;
+      border: 2px solid #e08ea4;
+      border-radius: 6px;
+      transition: background-color 0.2s;
+    }
+
+    .nav-btn:hover {
+      background-color: #fce4ec;
     }
 
     /* Основний контейнер сторінки */
@@ -113,6 +132,7 @@
 
   <header class="header-banner">
     <h2>Портфоліо</h2>
+    <a href="page2.html" class="nav-btn">Наступна сторінка</a>
   </header>
 
   <main class="container">
@@ -120,7 +140,7 @@
 
     <div class="profile-content">
       <div class="photo-box">
-        <img src="IMG_20261031_201730_789.jpg">
+        <img src="IMG_20261031_201730_789.jpg" alt="Фото Дарини">
       </div>
 
       <div class="info-box">
